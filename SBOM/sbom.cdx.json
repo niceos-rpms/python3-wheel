@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/wheel"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-wheel",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-wheel"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.46.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "69898d725734be0fa2e0a0e12de2c0245b1363520af76ea2956d772987dd4ad8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "787d961beac878cff8025e28e8ef8a5ae26649db281ba9c3d9b9288428271be5"
+        }
+      ],
+      "purl": "pkg:rpm/python3-wheel@0.46.1-1",
+      "type": "library",
+      "version": "0.46.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fd477efb5da0f7df1d3c76c73c14394002c844451bd63229d8570f376f5e6a38"
+        }
+      ],
+      "name": "wheel-0.46.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://pypi.org/packages/source/w/wheel/wheel-0.46.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "wheel-0.46.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "wheel",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-wheel"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-wheel"
+        }
+      ],
+      "purl": "pkg:pypi/wheel@0.46.1",
+      "type": "library",
+      "version": "0.46.1"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/wheel"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-wheel",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-wheel"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.46.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "69898d725734be0fa2e0a0e12de2c0245b1363520af76ea2956d772987dd4ad8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "787d961beac878cff8025e28e8ef8a5ae26649db281ba9c3d9b9288428271be5"
+        }
+      ],
+      "purl": "pkg:rpm/python3-wheel@0.46.1-1",
+      "type": "library",
+      "version": "0.46.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

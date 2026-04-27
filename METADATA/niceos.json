@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-wheel:python3-wheel:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel"
+    ],
+    "Provides": [
+      "python%{python3_version}dist(wheel) = 0.46.1-1"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/wheel@0.46.1",
+    "purl_rpm": "pkg:rpm/python3-wheel@0.46.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "wheel",
+      "version": "0.46.1"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "787d961beac878cff8025e28e8ef8a5ae26649db281ba9c3d9b9288428271be5",
+  "metadata_format": 2,
+  "package_dir": "python3-wheel",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-wheel.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "wheel-0.46.1.tar.gz",
+        "gost12": "f1a76950951820147ea3bca75c72da9f11dd9fd8fd03211cd4933014ff87644c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "wheel-0.46.1.tar.gz",
+        "remote_url": "https://pypi.org/packages/source/w/wheel/wheel-0.46.1.tar.gz",
+        "sha256": "fd477efb5da0f7df1d3c76c73c14394002c844451bd63229d8570f376f5e6a38",
+        "size": 54400,
+        "token": "https://pypi.org/packages/source/w/wheel/wheel-0.46.1.tar.gz",
+        "wanted": "wheel-0.46.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.46.1-1",
+    "gost12": "219ff88c8613e9d6ad416cea9a1f4f3229392f1414a27de48d68e0114a115330",
+    "license": "MIT",
+    "name_tag": "python3-wheel",
+    "preprocessed_sha256": "482e405dad736a34355d683aa6cb982be8d0e2b208cc331e035c14206099714c",
+    "release": "1",
+    "sha256": "69898d725734be0fa2e0a0e12de2c0245b1363520af76ea2956d772987dd4ad8",
+    "summary": "Wheel built-package format for Python",
+    "url": "https://pypi.org/project/wheel",
+    "version": "0.46.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "pypi.org"
+    ]
+  }
+}
